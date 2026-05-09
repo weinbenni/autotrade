@@ -1,0 +1,18 @@
+symbol: BTCUSDT
+interval: 1h
+mode: testnet            # paper | testnet
+poll_seconds: 30
+journal_path: data/journal.sqlite
+
+strategy:
+  fast: 20
+  slow: 50
+  rsi_period: 14
+  rsi_buy_max: 70
+  rsi_sell_overbought: 70
+
+risk:
+  risk_per_trade: 0.05         # 5% of equity per entry
+  stop_loss_pct: 0.03          # exit if -3% from entry
+  max_daily_loss_pct: 0.05     # halt trading after -5% on the day
+  max_position_qty: null
